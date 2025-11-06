@@ -1,0 +1,38 @@
+### Login as adminUser
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "username": "adminUser",
+  "password": "admin123"
+}
+
+### Login as modUser
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "username": "modUser",
+  "password": "mod123"
+}
+
+### Login as normalUser
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "username": "normalUser",
+  "password": "user123"
+}
+
+### Access admin-dashboard (replace <TOKEN>)
+GET http://localhost:3000/admin-dashboard
+Authorization: Bearer <TOKEN>
+
+### Access moderator-panel (replace <TOKEN>)
+GET http://localhost:3000/moderator-panel
+Authorization: Bearer <TOKEN>
+
+### Access user-profile (replace <TOKEN>)
+GET http://localhost:3000/user-profile
+Authorization: Bearer <TOKEN>
